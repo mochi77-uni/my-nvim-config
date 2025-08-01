@@ -1,0 +1,3 @@
+return {
+    "nemausus/vim-scons"
+}
